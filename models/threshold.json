@@ -1,0 +1,12 @@
+{
+    "threshold": 2.7447028160095215,
+    "calibration_percentile": 99.5,
+    "validation_samples": 45491,
+    "best_epoch": 30,
+    "best_validation_loss": 0.34328780199661146,
+    "input_features": 30,
+    "architecture": "30-24-16-8-16-24-30",
+    "training_labels_used": false,
+    "validation_labels_used": false,
+    "threshold_selection": "Normal validation reconstruction error percentile"
+}
